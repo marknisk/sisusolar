@@ -1,10 +1,19 @@
 *PV-PLANT*
-Inverter: Fronius Symo Gen24 Plus 8kW
+Inverter: Fronius Symo Gen24 Plus 8kW (hybrid)
 PV plant: 8.5kWp in two strings
+Grid meter: Fronius Smart Meter TS-63A
+Backup: Fronius Backup Controller 3PN-35A
 
 *BATTERY*
-2023 Nissan Leaf 62kWh battery
-Cables
-- HV cable
-- 
+2023 Nissan Leaf 62kWh battery (ZE1)
+- Typically 35-40kWh usable
 
+*BATTERY CONTROLLER*
+Board: Stark CMR (ESP32, dual CAN + RS485, WiFi)
+Firmware: Battery-Emulator v13.5.0 (installed 2026-11-05)
+Emulated battery: BYD 11kWh HVM over Modbus RTU
+
+*CONNECTIONS*
+- Leaf battery <-> Stark CMR: CAN
+- Stark CMR <-> Fronius: RS485 (Modbus RTU)
+- HV cable
